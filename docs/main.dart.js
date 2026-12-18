@@ -28483,7 +28483,7 @@ ask:function ask(a){this.a=a},
 alS(a){var s=0,r=A.H(t.b5),q,p,o,n,m,l,k,j,i,h
 var $async$alS=A.C(function(b,c){if(b===1)return A.E(c,r)
 for(;;)switch(s){case 0:i=t.N
-h=A.an(["serviceKey","\x16","numOfRows","30","pageNo","1","MobileOS","WEB","MobileApp","TravelZip","_type","json","arrange","Q","contentTypeId","12"],i,i)
+h=A.an(["serviceKey","43bbfd8d7e222244a045960b54ab31a2ef0a409ea155a47226c683f7564f4f0f","numOfRows","30","pageNo","1","MobileOS","WEB","MobileApp","TravelZip","_type","json","arrange","Q","contentTypeId","12"],i,i)
 if(a.length!==0)h.m(0,"lDongRegnCd",a)
 s=3
 return A.z(A.b_u(A.hJ("https://apis.data.go.kr/B551011/KorService2/areaBasedList2").a0d(h)).Lz(B.FH),$async$alS)
